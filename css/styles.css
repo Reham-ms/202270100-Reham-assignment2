@@ -438,7 +438,7 @@ textarea.error-field {
     color: #ffb4b4;
 }
 
-/* ========= Reveal Animation ========== */
+/* ========== Reveal Animation ========== */
 .reveal {
     opacity: 0;
     transform: translateY(18px);
