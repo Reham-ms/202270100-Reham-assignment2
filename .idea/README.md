@@ -22,4 +22,4 @@ I used AI tools to help generate ideas, improve JavaScript logic, and structure 
 More details are available in `docs/ai-usage-report.md`.
 
 ## Optional Live Link
-Vercel link here: >>>>
+https://github.com/Reham-ms/202270100-reham-assignment2.git
