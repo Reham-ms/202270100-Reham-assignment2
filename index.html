@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Reham's Personal Portfolio - Assignment 1" />
-    <title>Reham Portfolio | Assignment 1</title>
+    <meta name="description" content="Reham's Personal Portfolio - Assignment 2" />
+    <title>Reham Portfolio | Assignment2</title>
 
     <link rel="stylesheet" href="css/styles.css" />
 </head>
@@ -60,20 +60,17 @@
             </div>
 
             <div class="hero-card card" aria-label="Profile">
-
                 <img
                         class="profile-img"
                         src="assets/images/picture2.png"
                         alt="Reham Profile Photo"
-
-
                 />
 
                 <div class="hero-card-body">
                     <h2 class="hero-card-title">About this site</h2>
                     <p class="muted">
-                        This portfolio is my Assignment 1 foundation. It uses responsive design and includes JavaScript
-                        interactivity (theme toggle, smooth scrolling, and form validation).
+                        This portfolio builds on Assignment 1 and now includes interactive features such as project filtering,
+                        saved theme preference, and improved form feedback.
                     </p>
                 </div>
             </div>
@@ -81,7 +78,7 @@
     </section>
 
     <!-- ABOUT -->
-    <section class="section" id="about">
+    <section class="section reveal" id="about">
         <div class="container">
             <div class="section-head">
                 <h2>About Me</h2>
@@ -104,7 +101,7 @@
     </section>
 
     <!-- SKILLS -->
-    <section class="section alt" id="skills">
+    <section class="section alt reveal" id="skills">
         <div class="container">
             <div class="section-head">
                 <h2>Skills</h2>
@@ -143,21 +140,30 @@
     </section>
 
     <!-- PROJECTS -->
-    <section class="section" id="projects">
+    <section class="section reveal" id="projects">
         <div class="container">
             <div class="section-head">
                 <h2>Projects</h2>
-                <p class="muted">Two of my latest projects </p>
+                <p class="muted">Explore my projects by category.</p>
             </div>
 
-            <div class="projects-grid">
-                <article class="project card">
+            <div class="project-filters" role="group" aria-label="Project Filters">
+                <button class="btn btn-outline filter-btn active" type="button" data-filter="all">All</button>
+                <button class="btn btn-outline filter-btn" type="button" data-filter="html-css">HTML / CSS</button>
+                <button class="btn btn-outline filter-btn" type="button" data-filter="javascript">JavaScript</button>
+            </div>
+
+            <p id="projectsEmptyMessage" class="empty-message" hidden>
+                No projects found in this category.
+            </p>
+
+            <div class="projects-grid" id="projectsGrid">
+                <article class="project card reveal" data-category="html-css">
                     <div class="project-media">
                         <img
                                 class="profile-img"
                                 src="assets/images/NAKHLA.png"
-                                alt="Reham Profile Photo"
-
+                                alt="Screenshot of NAKHLA website"
                         />
                         <div class="media-fallback" aria-hidden="true"></div>
                     </div>
@@ -173,13 +179,12 @@
                     </div>
                 </article>
 
-                <article class="project card">
+                <article class="project card reveal" data-category="javascript">
                     <div class="project-media">
                         <img
                                 class="profile-img"
                                 src="assets/images/picture1.png"
-                                alt="Reham Profile Photo"
-
+                                alt="Screenshot of interactive contact form project"
                         />
                         <div class="media-fallback" aria-hidden="true"></div>
                     </div>
@@ -200,11 +205,11 @@
     </section>
 
     <!-- CONTACT -->
-    <section class="section alt" id="contact">
+    <section class="section alt reveal" id="contact">
         <div class="container">
             <div class="section-head">
                 <h2>Contact</h2>
-                <p class="muted"></p>
+                <p class="muted">Feel free to send me a message.</p>
             </div>
 
             <div class="contact-grid">
@@ -252,7 +257,7 @@
 
 <footer class="site-footer">
     <div class="container footer-inner">
-        <p>© <span id="year"></span> Reham. Built for Assignment 1.</p>
+        <p>© <span id="year"></span> Reham. Built for Assignment 2.</p>
         <p class="muted">HTML • CSS • JavaScript</p>
     </div>
 </footer>
@@ -260,3 +265,4 @@
 <script src="js/script.js"></script>
 </body>
 </html>
+\\done html
